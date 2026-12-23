@@ -9,13 +9,6 @@
   A from-scratch automotive cybersecurity training environment featuring a 2D sedan digital twin, synthetic ECUs, Linux SocketCAN, live CAN monitoring, and controlled replay and injection demonstrations.
 </p>
 
-<p align="center">
-  ![Platform](https://img.shields.io/badge/Platform-Linux-orange?style=for-the-badge&logo=linux)
-  ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python)
-  ![CAN](https://img.shields.io/badge/Protocol-CAN-00599C?style=for-the-badge)
-  ![SocketCAN](https://img.shields.io/badge/Interface-SocketCAN-green?style=for-the-badge)
-  ![Status](https://img.shields.io/badge/Project-Educational%20Prototype-purple?style=for-the-badge)
-</p>
 
 ---
 
